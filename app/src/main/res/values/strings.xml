@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TaskMaster</string>
+    <string-array name="task_categories">
+        <item>Personal</item>
+        <item>Trabajo</item>
+        <item>Estudios</item>
+        <item>Hogar</item>
+        <item>Otros</item>
+    </string-array>
+</resources>
